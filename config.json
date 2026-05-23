@@ -1,0 +1,6 @@
+{
+  "database": {
+    "mode": "sqlite",
+    "sqlite_path": "data/pathfinder.db"
+  }
+}
